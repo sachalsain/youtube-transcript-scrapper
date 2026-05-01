@@ -1,0 +1,706 @@
+2026-05-01 16:24:29,111 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Bizzare Fact of the day | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=AGecsL5k4Kg! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:24:45,474 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Bizzare Fact of the day | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=AGecsL5k4Kg! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:52:30,568 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Bizzare Fact of the day | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=AGecsL5k4Kg! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:07,697 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Exploring the Nether | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=2Q8AKt-SxOE! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:08,645 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Welcome to my 33 days old singleplayer world | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=lQEjkh4M0-Y! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:16,387 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Exploring the Nether | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=2Q8AKt-SxOE! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:17,358 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Welcome to my 33 days old singleplayer world | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=lQEjkh4M0-Y! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:18,350 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Send this to camman18 | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=r3A19z89C8w! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:19,372 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: trying to collect 100k in traffic ride ( ep 2 ) | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=DjShCG0y19w! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:20,263 | WARNING | app.services.transcript_service | Skipped video due to missing/unavailable transcript: Collecting 100,000 bucks in Traffic Rider ( ep 1) | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=DhWHivtRY7Y! This is most likely caused by:
+
+Subtitles are disabled for this video
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:54:21,603 | ERROR | app.services.transcript_service | Unexpected error while processing video: I give up !!!!!!!!!!!!!!!! | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=0Ww7KsEIlbY! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=0Ww7KsEIlbY! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:57:54,978 | ERROR | app.services.transcript_service | Unexpected error while processing video: Unlocking Low-Level Control: Customizing Keras Training Loops with JAX | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=1PZKfIyrYOc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=1PZKfIyrYOc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:57:56,599 | ERROR | app.services.transcript_service | Unexpected error while processing video: Building with Gemini Embedding 2: Our first natively multimodal embedding model | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=_en7QoZ_utc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=_en7QoZ_utc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:57:58,182 | ERROR | app.services.transcript_service | Unexpected error while processing video: Announcing Gemma 4, Google I/O ‘26 Updates, and more! - Google Developer News April 2026 | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=bKRe5wu4Fcw! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=bKRe5wu4Fcw! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:57:59,638 | ERROR | app.services.transcript_service | Unexpected error while processing video: Building Voice Agents with Gemini Live API and Agora’s Conversational AI | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=2ltcbA2CCTo! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=2ltcbA2CCTo! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:01,201 | ERROR | app.services.transcript_service | Unexpected error while processing video: Introducing Keras Recommenders: state-of-the-art recommendation techniques at your fingertips | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ZYeE4sYoRkw! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ZYeE4sYoRkw! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:02,600 | ERROR | app.services.transcript_service | Unexpected error while processing video: 5 tips on keeping your code clean with Gemini | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=AJzxY_hhR6A! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=AJzxY_hhR6A! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:03,931 | ERROR | app.services.transcript_service | Unexpected error while processing video: Find the commit in the fewest commands! | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=eCHKCAWAnWE! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=eCHKCAWAnWE! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:05,231 | ERROR | app.services.transcript_service | Unexpected error while processing video: Give your Gemini Live Agent a phone number! | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qznOtwiGudo! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qznOtwiGudo! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:06,463 | ERROR | app.services.transcript_service | Unexpected error while processing video: That moment when you realize you’re on “Do Not Disturb” | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=TuHY331TGh4! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=TuHY331TGh4! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:08,372 | ERROR | app.services.transcript_service | Unexpected error while processing video: Fireside chat on an agentic simulation: Race Condition | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=WYPdz3OZfuQ! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=WYPdz3OZfuQ! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:10,173 | ERROR | app.services.transcript_service | Unexpected error while processing video: Explore a high-scale agentic AI-powered simulation sandbox with Gemini Enterprise Agent Platform | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=m6EyN2Z7HJk! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=m6EyN2Z7HJk! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:11,586 | ERROR | app.services.transcript_service | Unexpected error while processing video: “I’ll just fix this bug real quick!” | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=X4uePFyUpmY! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=X4uePFyUpmY! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:12,906 | ERROR | app.services.transcript_service | Unexpected error while processing video: CLI or MCP?  How should AI agents interact with external tools? | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=7UOxdg6hUT8! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=7UOxdg6hUT8! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:14,878 | ERROR | app.services.transcript_service | Unexpected error while processing video: Introducing Agents CLI in Agent Platform | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ECYKo70pPNc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ECYKo70pPNc! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:16,283 | ERROR | app.services.transcript_service | Unexpected error while processing video: Deep Research Max: A step change for autonomous research agents | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=CfYx8FF26u8! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=CfYx8FF26u8! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+2026-05-01 16:58:17,566 | ERROR | app.services.transcript_service | Unexpected error while processing video: See the capabilities of Gemini Live in real time | 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=EPkU9ko2o4Y! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
+Traceback (most recent call last):
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\services\transcript_service.py", line 43, in pull_channel_transcripts
+    transcript = self.transcript_client.fetch_transcript(
+        video_id=video.video_id,
+        languages=languages,
+    )
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\app\clients\transcript_client.py", line 15, in fetch_transcript
+    transcript = self.client.fetch(video_id, languages=languages)
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_api.py", line 73, in fetch
+    .fetch(preserve_formatting=preserve_formatting)
+     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 139, in fetch
+    _raise_http_errors(response, self.video_id).text,
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\Upwork Projects\YouTubeTranscriptScrapper\.venv\Lib\site-packages\youtube_transcript_api\_transcripts.py", line 96, in _raise_http_errors
+    raise IpBlocked(video_id)
+youtube_transcript_api._errors.IpBlocked: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=EPkU9ko2o4Y! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+Ways to work around this are explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!
